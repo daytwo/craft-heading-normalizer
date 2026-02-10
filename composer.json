@@ -1,0 +1,41 @@
+{
+  "name": "daytwo/heading-state",
+  "description": "Heading Normalizer - heading level normalization for Craft CMS",
+  "version": "1.0.0",
+  "type": "craft-plugin",
+  "license": "proprietary",
+  "autoload": {
+    "psr-4": {
+      "daytwo\\headingstate\\": "src/"
+    }
+  },
+  "require": {
+    "craftcms/cms": "^5.0",
+    "ext-dom": "*",
+    "ext-libxml": "*",
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "craftcms/ecs": "dev-main",
+    "craftcms/phpstan": "dev-main"
+  },
+  "extra": {
+    "handle": "heading-normalizer",
+    "name": "Heading Normalizer",
+    "version": "1.0.0",
+    "description": "Heading normalization and state tracking for templates and rich text.",
+    "developer": "Paulo Paes",
+    "developerUrl": "https://daytwo.no",
+    "class": "daytwo\\headingstate\\HeadingState"
+  },
+  "config": {
+    "sort-packages": true,
+    "platform": {
+      "php": "8.2"
+    },
+    "allow-plugins": {
+      "yiisoft/yii2-composer": true,
+      "craftcms/plugin-installer": true
+    }
+  }
+}

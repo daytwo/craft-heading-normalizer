@@ -1,0 +1,102 @@
+{% import '_includes/forms.twig' as forms %}
+
+{{ forms.booleanMenuField({
+    label: 'Enforce single H1',
+    id: 'enforceSingleH1',
+    name: 'enforceSingleH1',
+    value: settings.enforceSingleH1,
+    includeEnvVars: true,
+    errors: settings.getErrors('enforceSingleH1')
+}) }}
+
+<p class="light">Resolved value:
+	<strong>{{ settings.getEnforceSingleH1Bool() ? 'Enabled' : 'Disabled' }}</strong>
+</p>
+
+{{ forms.booleanMenuField({
+    label: 'Allow heading backtracking',
+    id: 'allowBacktracking',
+    name: 'allowBacktracking',
+    value: settings.allowBacktracking,
+    includeEnvVars: true,
+    instructions: 'Allow headings to move to a higher-level tag (for example h4 back to h2).',
+    errors: settings.getErrors('allowBacktracking')
+}) }}
+
+<p class="light">Resolved value:
+	<strong>{{ settings.getAllowBacktrackingBool() ? 'Enabled' : 'Disabled' }}</strong>
+</p>
+
+{{ forms.booleanMenuField({
+    label: 'Allow skipping heading levels',
+    id: 'allowSkipping',
+    name: 'allowSkipping',
+    value: settings.allowSkipping,
+    includeEnvVars: true,
+    instructions: 'Allow jumps like h2 directly to h4 without clamping.',
+    errors: settings.getErrors('allowSkipping')
+}) }}
+
+<p class="light">Resolved value:
+	<strong>{{ settings.getAllowSkippingBool() ? 'Enabled' : 'Disabled' }}</strong>
+</p>
+
+{{ forms.booleanMenuField({
+    label: 'Normalize full HTML responses',
+    id: 'normalizeResponse',
+    name: 'normalizeResponse',
+    value: settings.normalizeResponse,
+    includeEnvVars: true,
+    instructions: 'When enabled, the plugin will parse full HTML responses and rewrite heading tags to match the rules. This can add latency on large pages.',
+    errors: settings.getErrors('normalizeResponse')
+}) }}
+
+<p class="light">Resolved value:
+	<strong>{{ settings.getNormalizeResponseBool() ? 'Enabled' : 'Disabled' }}</strong>
+</p>
+
+{{ forms.textField({
+    label: 'Stream normalize above bytes',
+    id: 'streamingNormalizeBytes',
+    name: 'streamingNormalizeBytes',
+    value: settings.streamingNormalizeBytes,
+    type: 'number',
+    min: 0,
+    includeEnvVars: true,
+    instructions: 'When full-response normalization is enabled, switch to a streaming parser for responses larger than this size. Use 0 to always use DOM parsing.',
+    errors: settings.getErrors('streamingNormalizeBytes')
+}) }}
+
+<p class="light">Resolved value:
+	<strong>{{ settings.getStreamingNormalizeBytes() }} bytes</strong>
+</p>
+
+{{ forms.textField({
+    label: 'Skip normalization above bytes',
+    id: 'maxNormalizeBytes',
+    name: 'maxNormalizeBytes',
+    value: settings.maxNormalizeBytes,
+    type: 'number',
+    min: 0,
+    includeEnvVars: true,
+    instructions: 'When full-response normalization is enabled, skip processing entirely for responses larger than this size. Use 0 for no upper limit.',
+    errors: settings.getErrors('maxNormalizeBytes')
+}) }}
+
+<p class="light">Resolved value:
+	<strong>{{ settings.getMaxNormalizeBytes() }} bytes</strong>
+</p>
+
+{{ forms.booleanMenuField({
+    label: 'Log normalization events',
+    id: 'logNormalization',
+    name: 'logNormalization',
+    value: settings.logNormalization,
+    includeEnvVars: true,
+    instructions: 'When enabled, logs when normalization is skipped or switched to streaming due to response size.',
+    errors: settings.getErrors('logNormalization')
+}) }}
+
+<p class="light">Resolved value:
+	<strong>{{ settings.getLogNormalizationBool() ? 'Enabled' : 'Disabled' }}</strong>
+</p>
