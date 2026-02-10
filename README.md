@@ -1,7 +1,6 @@
 # Heading Normalizer
 
-Heading Normalizer is a Craft CMS 5 plugin that keeps heading levels consistent across templates and rich text output.
-It can enforce a single H1, prevent level skipping, and optionally normalize headings in the full HTML response.
+Heading Normalizer is a Craft CMS 5 plugin that keeps heading levels consistent across templates and rich text output. It can enforce a single H1, prevent level skipping, and optionally normalize headings in the full HTML response.
 
 ## Features
 
@@ -15,25 +14,13 @@ It can enforce a single H1, prevent level skipping, and optionally normalize hea
 - Craft CMS 5.x
 - PHP 8.2+
 
-## Installation (local plugin)
+## Installation (Craft Plugin Store)
 
-This project uses a local path repository. Add the plugin to the root composer.json:
-
-```json
-{
-	"repositories": [
-		{"type": "path", "url": "plugins/heading-state"}
-	],
-	"require": {
-		"daytwo/heading-state": "1.0.0"
-	}
-}
-```
-
-Then run:
+1) Install the plugin from the Craft Plugin Store in the Control Panel.
+2) Or via Composer:
 
 ```bash
-composer update daytwo/heading-state
+composer require daytwo/heading-normalizer
 ./craft plugin/install heading-normalizer
 ```
 
@@ -153,3 +140,11 @@ These rules are applied by Twig helpers and/or full-response normalization.
 ## Changelog
 
 - 1.0.0: Initial release.
+
+## License
+
+This plugin is proprietary software. Usage requires a valid license purchased via the Craft CMS Plugin Store. See LICENSE for details.
+
+## Support
+
+For support, use the Craft Plugin Store support tab or contact Daytwo AS.

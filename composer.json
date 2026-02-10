@@ -1,5 +1,5 @@
 {
-  "name": "daytwo/heading-state",
+  "name": "daytwo/heading-normalizer",
   "description": "Heading Normalizer - heading level normalization for Craft CMS",
   "version": "1.0.0",
   "type": "craft-plugin",
