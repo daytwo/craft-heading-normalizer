@@ -1,35 +1,40 @@
-Heading Normalizer License
+Copyright © Daytwo
 
-Copyright (c) 2026 Daytwo AS. All rights reserved.
+Permission is hereby granted to any person obtaining a copy of this software
+(the “Software”) to use, copy, modify, merge, publish and/or distribute copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
 
-This is a proprietary license. You may use this software only if you have
-purchased a valid license for it via the Craft CMS Plugin Store and only in
-accordance with the terms of that purchase.
+1. **Don’t plagiarize.** The above copyright notice and this license shall be
+   included in all copies or substantial portions of the Software.
 
-Permission is granted to install and use the software on sites covered by your
-paid license. No other rights are granted.
+2. **Don’t use the same license on more than one project.** Each licensed copy
+   of the Software shall be actively installed in no more than one production
+   environment at a time.
 
-You may not:
-- Copy, redistribute, or sublicense the software.
-- Modify, adapt, translate, or create derivative works of the software.
-- Reverse engineer, decompile, or disassemble the software, except to the
-  extent required by applicable law.
-- Remove or alter any copyright, trademark, or proprietary notices.
+3. **Don’t mess with the licensing features.** Software features related to
+   licensing shall not be altered or circumvented in any way, including (but
+   not limited to) license validation, payment prompts, feature restrictions,
+   and update eligibility.
 
-Support and updates are provided only for valid licensed copies.
+4. **Pay up.** Payment shall be made immediately upon receipt of any notice,
+   prompt, reminder, or other message indicating that a payment is owed.
 
-Termination
-Your rights under this license terminate automatically if you breach any term.
-Upon termination, you must stop using the software and delete all copies.
+5. **Follow the law.** All use of the Software shall not violate any applicable
+   law or regulation, nor infringe the rights of any other person or entity.
 
-Disclaimer of Warranty
-THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY
-KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+Failure to comply with the foregoing conditions will automatically and
+immediately result in termination of the permission granted hereby. This
+license does not include any right to receive updates to the Software or
+technical support. Licensees bear all risk related to the quality and
+performance of the Software and any modifications made or obtained to it,
+including liability for actual and consequential harm, such as loss or
+corruption of data, and any necessary service, repair, or correction.
 
-Limitation of Liability
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL DAYTWO AS BE LIABLE
-FOR ANY DAMAGES (INCLUDING, WITHOUT LIMITATION, LOST PROFITS, LOST DATA,
-BUSINESS INTERRUPTION, OR ANY INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL
-DAMAGES) ARISING OUT OF THE USE OR INABILITY TO USE THE SOFTWARE, EVEN IF
-ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, INCLUDING SPECIAL, INCIDENTAL AND CONSEQUENTIAL DAMAGES, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
